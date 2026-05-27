@@ -2,6 +2,10 @@
 
 Production-ready WebSocket SDK for Q.Sockets. Isomorphic, typed, and extensible.
 
+[![GitHub](https://img.shields.io/github/stars/qstart-soft/qsockets-ts-client.svg?style=social)](https://github.com/qstart-soft/qsockets-ts-client)
+https://github.com/qstart-soft/qsockets-ts-client
+
+
 [![npm version](https://img.shields.io/npm/v/@qstart/qsockets-client.svg)](https://www.npmjs.com/package/@qstart/qsockets-client)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
