@@ -1,5 +1,11 @@
 # @qstart/qsockets-client
 
+## 1.0.2
+
+### Patch Changes
+
+- Added links to the landing page.
+
 ## 1.0.1
 
 ### Patch Changes

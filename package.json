@@ -1,6 +1,6 @@
 {
   "name": "@qstart/qsockets-client",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Production-ready WebSocket SDK for Q.Sockets",
   "main": "./dist/index.cjs",
   "module": "./dist/index.mjs",
