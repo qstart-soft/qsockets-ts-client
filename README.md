@@ -1,6 +1,6 @@
 # Q.Sockets TS Client
 
-Production-ready WebSocket SDK for Q.Sockets. Isomorphic, typed, and extensible.
+Production-ready WebSocket SDK for Q.Sockets. Isomorphic, typed, and extensible. https://qsockets.ru/en
 
 [![GitHub](https://img.shields.io/github/stars/qstart-soft/qsockets-ts-client.svg?style=social)](https://github.com/qstart-soft/qsockets-ts-client)
 https://github.com/qstart-soft/qsockets-ts-client

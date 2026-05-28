@@ -1,6 +1,6 @@
 # Q.Sockets TS Client (Russian)
 
-Production-ready WebSocket SDK для Q.Sockets. Изоморфная, типизированная и расширяемая библиотека.
+Production-ready WebSocket SDK для Q.Sockets. Изоморфная, типизированная и расширяемая библиотека. https://qsockets.ru/ru
 
 [![GitHub](https://img.shields.io/github/stars/qstart-soft/qsockets-ts-client.svg?style=social)](https://github.com/qstart-soft/qsockets-ts-client)
 https://github.com/qstart-soft/qsockets-ts-client
